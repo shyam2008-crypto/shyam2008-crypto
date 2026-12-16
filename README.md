@@ -1,148 +1,81 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:1e3a8a,100:7c3aed&height=280&section=header&text=ARISE&fontSize=110&fontColor=67e8f9&animation=twinkling&fontAlignY=42&desc=I%20ALONE%20LEVEL%20UP&descSize=22&descColor=c4b5fd&descAlignY=68&stroke=a78bfa&strokeWidth=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,45:001a08,100:00ff41&height=220&section=header&text=GANA%20SHYAM&fontSize=58&fontColor=00ff41&animation=twinkling&fontAlignY=42&desc=WAKE%20UP.%20LEARN.%20BUILD.%20REPEAT.&descSize=16&descColor=b7ffca&descAlignY=68" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2600&pause=700&color=67E8F9&background=02061700&center=true&vCenter=true&width=760&height=60&lines=%5B+SYSTEM+%5D+A+new+player+has+been+detected.;%5B+SYSTEM+%5D+Daily+Quest%3A+Ship+code.+Never+skip.;%5B+SYSTEM+%5D+Class+assigned%3A+AI+%26+ML+Engineer.;%5B+SYSTEM+%5D+Skill+acquired%3A+Agentic+AI.;%5B+SYSTEM+%5D+Do+you+wish+to+level+up%3F+%5BYES%5D" alt="System messages" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+Python+%7C+AI%2FML+%7C+Generative+AI;%3E+Exploring+how+LLMs+work;%3E+Building+projects%2C+one+commit+at+a+time" alt="Typing intro" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=640&lines=%22The+weak+see+obstacles.+The+strong+see+dungeons.%22;%22I+am+not+the+same+as+yesterday.%22" alt="quote" />
-
-<br/>
-
-![Scanned](https://komarev.com/ghpvc/?username=shyam2008-crypto&label=PLAYERS%20SCANNED&color=1e3a8a&style=for-the-badge)
-![Rank](https://img.shields.io/badge/RANK-E%20%E2%86%92%20S-7c3aed?style=for-the-badge&logo=rankedin&logoColor=white)
-![Class](https://img.shields.io/badge/CLASS-AI%20%26%20ML%20ENGINEER-0ea5e9?style=for-the-badge)
-![Guild](https://img.shields.io/badge/GUILD-Newton%20School%20x%20SVYASA-1e3a8a?style=for-the-badge)
-![Gate](https://img.shields.io/badge/GATE-Bengaluru-020617?style=for-the-badge&labelColor=7c3aed)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,50:1e3a8a,100:7c3aed&height=3&section=header" width="80%"/>
-
-</div>
-
-## `[ ! ]  NOTIFICATION`
-
-> **[ SYSTEM ]**
-> > You have acquired the title **"The One Who Levels Up"**.
-> > > *Effect: +100% determination while debugging at 2 AM.*
-> > >
-> > > ---
-> > >
-> > > ## 🪟 `[ STATUS WINDOW ]`
-> > >
-> > > ```text
-> > > ╔══════════════════════════════════════════════════════════╗
-> > > ║  PLAYER      : Gana Shyam  (shyam2008-crypto)            ║
-> > > ║  TITLE       : The One Who Levels Up                     ║
-> > > ║  JOB         : CS Undergrad, AI & Machine Learning       ║
-> > > ║  GUILD       : Newton School of Technology x SVYASA      ║
-> > > ║  LOCATION    : Bengaluru, India                          ║
-> > > ║  RANK        : E  ───────────────►  S   (in progress)    ║
-> > > ╠══════════════════════════════════════════════════════════╣
-> > > ║  LEVEL  1        HP [████████████]    MP [█████████░░░]  ║
-> > > ╠══════════════════════════════════════════════════════════╣
-> > > ║  STR  Python ........ ████████░░  80                     ║
-> > > ║  AGI  Git & CLI ..... ██████░░░░  60                     ║
-> > > ║  INT  AI / ML ....... ███████░░░  70                     ║
-> > > ║  SEN  Debugging ..... ███████░░░  70                     ║
-> > > ║  VIT  Consistency ... █████████░  90                     ║
-> > > ╚══════════════════════════════════════════════════════════╝
-> > > ```
-> > >
-> > > ---
-> > >
-> > > ## ⚔️ `[ SKILL TREE ]`
-> > >
-> > > <div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,git,github,linux,bash,html,css,js,vscode,md&theme=dark" />
-
-</div>
-
-| Skill | Type | Level |
-|---|---|---|
-| 🤖 Agentic AI | Active | `Lv. 2` &nbsp; ▰▰▱▱▱ |
-| ✨ Generative AI | Active | `Lv. 2` &nbsp; ▰▰▱▱▱ |
-| 🐍 Python | Passive | `Lv. 4` &nbsp; ▰▰▰▰▱ |
-| 💻 Terminal & Git | Active | `Lv. 3` &nbsp; ▰▰▰▱▱ |
-| 🎨 Frontend | Passive | `Lv. 3` &nbsp; ▰▰▰▱▱ |
-
----
-
-## 📜 `[ DAILY QUEST ]`
-
-- [x] Write code
-- [ ] - [x] Learn something new in AI
-- [ ] - [x] Commit to GitHub
-- [ ] - [ ] Ship a project *(always in progress)*
-
-- [ ] > **WARNING:** Failure to complete the daily quest will result in a penalty. *(Just kidding. Mostly.)*
-
-- [ ] ---
-
-- [ ] ## 🏰 `[ DUNGEON GATES ]`
-
-- [ ] <div align="center">
-
-| 🌀 **Gate: Digital Detective** | 🔒 **Gate: ???** |
-|:---:|:---:|
-| **Rank D** dungeon. Nine missions on how computers work: Terminal, Git, binary and networking. **CLEARED.** | **Rank ?** New AI projects are being summoned. |
-| [![Enter](https://img.shields.io/badge/ENTER_GATE-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shyam2008-crypto/digital-detective-0879) | ![Sealed](https://img.shields.io/badge/SEALED-020617?style=for-the-badge&logoColor=c4b5fd) |
+![Profile Views](https://komarev.com/ghpvc/?username=shyam2008-crypto&label=PROFILE%20SCANS&color=00ff41&style=for-the-badge)
 
 </div>
 
 ---
 
-## 🌑 `[ SHADOW ARMY ]`
+## `> whoami`
+
+Hi, I'm **Gana Shyam** — a developer learning and building at the intersection of **Python, AI/ML and Generative AI**.
+
+- 🐍 Learning Python and strengthening my programming fundamentals.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Learning about Generative AI, LLMs and Agentic AI.
+- 🛠️ Building practical projects and improving through hands-on work.
+
+## `> tech_stack`
 
 <div align="center">
 
-| Shadow | Role | Status |
-|:---:|:---:|:---:|
-| 🗡️ **Igris** | Python | `EXTRACTED` |
-| 🐜 **Beru** | Git & CLI | `EXTRACTED` |
-| 🐺 **Tank** | Frontend | `TRAINING` |
-| 👁️ **Agent Shadow** | Agentic AI | `AWAKENING` |
+<img src="https://skillicons.dev/icons?i=python,git,github,linux,bash,html,css,js,vscode&theme=dark" />
 
-*"ARISE."*
+</div>
+
+**Currently exploring:** Python · AI/ML · Generative AI · LLMs · Agentic AI
+
+---
+
+## `> featured_projects`
+
+### 01. LLM Pipeline Explorer
+An interactive project that demonstrates how text is processed by language models.
+
+- Build a vocabulary and tokenize sentences.
+- Explore sentence embeddings in a 3D plot.
+- Compare spelling-based and meaning-based representations.
+- Find similar sentence pairs.
+
+<sub>🟢 <a href="https://llm-pipeline-explorer-flame.vercel.app/">LIVE DEMO</a> · <a href="https://github.com/shyam2008-crypto/llm-pipeline-explorer">SOURCE CODE</a></sub>
+
+### 02. Digital Detective
+A hands-on learning project covering computer fundamentals through documented missions, including terminal commands, operating systems, number systems, Git/GitHub and networking.
+
+<sub>🟢 <a href="https://github.com/shyam2008-crypto/digital-detective-8079">VIEW PROJECT</a></sub>
+
+### 03. LLM Playground
+A project exploring interactions and experimentation with large language models.
+
+<sub>🟢 <a href="https://github.com/shyam2008-crypto/llm-playground">VIEW PROJECT</a></sub>
+
+---
+
+## `> github_activity`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shyam2008-crypto&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyam2008-crypto&layout=compact&theme=chartreuse-dark&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=shyam2008-crypto&theme=dark&hide_border=true" />
 
 </div>
 
 ---
 
-## 📊 `[ PLAYER STATS ]`
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shyam2008-crypto&show_icons=true&theme=dark&bg_color=020617&title_color=67e8f9&icon_color=a78bfa&text_color=e2e8f0&border_color=7c3aed" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyam2008-crypto&layout=compact&theme=dark&bg_color=020617&title_color=67e8f9&text_color=e2e8f0&border_color=7c3aed" />
+`SYSTEM STATUS: LEARNING IN PROGRESS`
 
-<br/>
+**There is no spoon. There is only code.**
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shyam2008-crypto&theme=dark&background=020617&ring=7C3AED&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=A78BFA&border=7C3AED" />
+[GitHub](https://github.com/shyam2008-crypto) · [LinkedIn](https://www.linkedin.com/in/gana-shyam-3b4359255/)
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shyam2008-crypto&bg_color=020617&color=67e8f9&line=7c3aed&point=ffffff&area=true&area_color=1e3a8a&hide_border=true&title_color=67e8f9" width="95%" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shyam2008-crypto&theme=onedark&no-frame=true&row=1&column=7" />
-
-</div>
-
----
-
-## 📡 `[ SUMMON ME ]`
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-1e3a8a?style=for-the-badge&logo=gmail&logoColor=67e8f9)](mailto:sherlasrivathsa12@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=c4b5fd)](https://www.linkedin.com/in/gana-shyam-3b4359255)
-[![Discord](https://img.shields.io/badge/Discord-vathsaa12-1e3a8a?style=for-the-badge&logo=discord&logoColor=67e8f9)](https://discord.com/users/vathsaa12)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=%5B+SYSTEM+%5D+Player+is+online.;I+alone+level+up." alt="footer" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:020617&height=140&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a08,50:003b16,100:00ff41&height=100&section=footer" width="100%" />
 
 </div>
