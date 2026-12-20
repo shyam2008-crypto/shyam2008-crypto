@@ -6,6 +6,8 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=shyam2008-crypto&label=PROFILE%20SCANS&color=00ff41&style=for-the-badge)
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-gana--shyam--portfolio.vercel.app-00ff41?style=for-the-badge&labelColor=000000)](https://gana-shyam-portfolio.vercel.app)
+
 </div>
 
 ---
@@ -74,7 +76,7 @@ A project exploring interactions and experimentation with large language models.
 
 **There is no spoon. There is only code.**
 
-[GitHub](https://github.com/shyam2008-crypto) · [LinkedIn](https://www.linkedin.com/in/gana-shyam-3b4359255/)
+[Portfolio](https://gana-shyam-portfolio.vercel.app) · [GitHub](https://github.com/shyam2008-crypto) · [LinkedIn](https://www.linkedin.com/in/gana-shyam-3b4359255/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a08,50:003b16,100:00ff41&height=100&section=footer" width="100%" />
 
