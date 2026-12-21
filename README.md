@@ -51,9 +51,9 @@ A hands-on learning project covering computer fundamentals through documented mi
 <sub>🟢 <a href="https://github.com/shyam2008-crypto/digital-detective-8079">VIEW PROJECT</a></sub>
 
 ### 03. LLM Playground
-A project exploring interactions and experimentation with large language models.
+An interactive, in-browser playground for experimenting with how large language models work.
 
-<sub>🟢 <a href="https://github.com/shyam2008-crypto/llm-playground">VIEW PROJECT</a></sub>
+<sub>🟢 <a href="https://llm-playground-rho-five.vercel.app">LIVE DEMO</a> · <a href="https://github.com/shyam2008-crypto/llm-playground">VIEW PROJECT</a></sub>
 
 ---
 
