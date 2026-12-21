@@ -57,6 +57,32 @@ An interactive, in-browser playground for experimenting with how large language 
 
 ---
 
+## `> latest_repos`
+
+<!-- LATEST_REPOS:START -->
+| Repo | What it is | Language | Created | Links |
+|---|---|---|---|---|
+| **Worksheet-13b** | — | Python | 21 Dec 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-13b">CODE</a> |
+| **Worksheet-13a** | — | — | 21 Dec 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-13a">CODE</a> |
+| **my_Portfolio** | — | HTML | 02 Nov 2026 | <a href="https://github.com/shyam2008-crypto/my_Portfolio">CODE</a> |
+| **Worksheet-12a** | — | Python | 14 Oct 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-12a">CODE</a> |
+<!-- LATEST_REPOS:END -->
+
+## `> recent_activity`
+
+<!-- RECENT_ACTIVITY:START -->
+- Forked [mishrsoumitra/open-source-lab](https://github.com/mishrsoumitra/open-source-lab) · 21 Dec 2026
+- Created branch in [shyam2008-crypto/ohmyzsh-ohmyzsh](https://github.com/shyam2008-crypto/ohmyzsh-ohmyzsh) · 18 Dec 2026
+- Commented in [nst-org/ohmyzsh-ohmyzsh](https://github.com/nst-org/ohmyzsh-ohmyzsh) · 19 Dec 2026
+- Opened a pull request in [nst-org/ohmyzsh-ohmyzsh](https://github.com/nst-org/ohmyzsh-ohmyzsh) · 19 Dec 2026
+- Commented in [nst-org/ohmyzsh-ohmyzsh](https://github.com/nst-org/ohmyzsh-ohmyzsh) · 18 Dec 2026
+- Opened a pull request in [nst-org/ohmyzsh-ohmyzsh](https://github.com/nst-org/ohmyzsh-ohmyzsh) · 18 Dec 2026
+<!-- RECENT_ACTIVITY:END -->
+
+<sub>Auto-updated every hour by a GitHub Action.</sub>
+
+---
+
 ## `> github_activity`
 
 <div align="center">
