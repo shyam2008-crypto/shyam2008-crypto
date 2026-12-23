@@ -25,7 +25,7 @@ Hi, I'm **Gana Shyam** — a developer learning and building at the intersection
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,linux,bash,html,css,js,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,git,github,linux,bash,html,css,vscode&theme=dark" />
 
 </div>
 
