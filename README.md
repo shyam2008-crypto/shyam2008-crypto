@@ -64,7 +64,7 @@ An interactive, in-browser playground for experimenting with how large language 
 |---|---|---|---|---|
 | **Worksheet-13b** | — | Python | 21 Dec 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-13b">CODE</a> |
 | **Worksheet-13a** | — | — | 21 Dec 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-13a">CODE</a> |
-| **my_Portfolio** | — | HTML | 02 Nov 2026 | <a href="https://github.com/shyam2008-crypto/my_Portfolio">CODE</a> |
+| **my_Portfolio** | — | HTML | 02 Nov 2026 | <a href="https://gana-shyam-portfolio.vercel.app">LIVE DEMO</a> · <a href="https://github.com/shyam2008-crypto/my_Portfolio">CODE</a> |
 | **Worksheet-12a** | — | Python | 14 Oct 2026 | <a href="https://github.com/shyam2008-crypto/Worksheet-12a">CODE</a> |
 <!-- LATEST_REPOS:END -->
 
